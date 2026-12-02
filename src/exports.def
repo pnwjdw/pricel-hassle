@@ -1,0 +1,7 @@
+EXPORTS
+    InitializeASI
+    SightAttachGraphics
+    SightDrawFrame
+    SightWindowMessage
+    SightDetachGraphics
+    SightShutdown
